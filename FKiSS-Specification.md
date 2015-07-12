@@ -5,11 +5,12 @@ This document written by Dov Sherman with a lot of help from Yav.
 
 FKISS extension format is an extension to the existing KISS configuration format.  FKISS code appears as comment lines at the end of KISS .CNF file.  Usually, the code appears at the end of the file but this is not a requirement.
 
-## General format
+# General format
 
 All lines containing FKISS statements must begin with ;@ but more than one statement can appear on a line.  For example:
 
-```                 ;@map(#1) unmap("hat.cel")
+```
+                 ;@map(#1) unmap("hat.cel")
 ```
                  ...and...
 ```
@@ -19,36 +20,26 @@ All lines containing FKISS statements must begin with ;@ but more than one state
                  ...would have the same effect
 
    After the ;@ any amount of spaces or tabs may appear before statements:
-
+```
                  ;@map(#1)
+```
                  ...and...
+```
                  ;@            map(#1)
+```
                  ...are equivalent
 
-   FKISS Code is made up by an Identifier followed by a series of Events which
-   each control series of Actions.
+FKISS Code is made up by an Identifier followed by a series of Events which each control series of Actions.
 
-
-
-
-
-Identifier
+##Identifier
 
    ;@EventHandler
       This is the first line of the FKISS animation/sound code.  It alerts
       FKISS that following lines should be read as FKISS commands.  Only lines
       appearing after this statement are treated as FKISS code.
 
-
-
-Actions
-   An Action is a command which is immediately executed. The sequence of
-   actions in a given event is not defined.  In an ideal implementation, all
-   actions defined for a given event would have parallel execution (occur at
-   the exact same time).  Usual implementation executes action in listed order.
-
-
-
+##Actions
+An Action is a command which is immediately executed. The sequence of actions in a given event is not defined.  In an ideal implementation, all actions defined for a given event would have parallel execution (occur at the exact same time).  Usual implementation executes action in listed order
 
    ;@map(item or cel)
       This event takes one argument as an item number defining a group of
@@ -56,17 +47,11 @@ Actions
       It causes the relevant cel or cels to become visible on any pages
       they are defined on.
 
-
-
-
    ;@unmap(item or cel)
       This event takes one argument as an item number defining a group of
       cels or a filename defining a single cel.
       It causes the relevant cel or cels to become invisible on any pages
       they are defined on.
-
-
-
 
    ;@altmap(item or cel)
       This event takes one argument as an item number defining a group of
@@ -74,18 +59,12 @@ Actions
       It causes the relevant cel or cels to become visible if currently
       invisible and invisible if currently visible.
 
-
-
-
    ;@sound(WAV or AU file)
       This event takes one argument as the filename for a WAV or AU format
       sound sample.
       It causes the given sound sample to be played.  It is recommended
       that alternate CNF files using each format be available since
       different viewers may be capable of only one format or the other.
-
-
-
 
    ;@move(item, x, y)
       This event takes three arguments.
@@ -97,23 +76,15 @@ Actions
          ;@move(#5, 10, -3) ; Causes item #5 to move 10 pixels to the
                               right and 3 pixels up
 
-
-
    ;@changeset(number)
       This event takes one argument as a set/page number.
       It causes the viewer to switch to the given set/page as long as the
       given set/page is defined.
 
-
-
-
    ;@changecol(number)
       This event takes one argument as a palette number.
       It causes the viewer to switch to the given palette.  Only relevant
       if the KISS data set is of the customizable palette style.
-
-
-
 
    ;@timer(alarm, delay)
       This event takes two arguments.
@@ -125,9 +96,6 @@ Actions
       Setting the delay time to zero will cancel any timers for that
       alarm.
 
-
-
-
    ;@randomtimer(alarm, delay, variance)
       This event takes three arguments.
       The first argument is an alarm number.
@@ -138,29 +106,17 @@ Actions
       range. If a timer is already active for the given alarm, the new
       delay value take precedence.
 
-
-
-
    ;@nop()
       Perform no action.
-
-
-
 
    ;@quit()
       Exits the KISS viewer entirely.
 
-
-
-
-Events
+##Events
    An Event is an Event command followed by a series of Actions which are
    executed when the given Event is called.  All Actions listed after an Event
    command are considered part of the Event until another Event commands is
    encountered.
-
-
-
 
    ;@initialize()
       This event signifies that the following actions should be executed
@@ -173,16 +129,12 @@ Events
                  ;@  unmap(#5)
                  ;@  sound("welcome.wav")
 
-
-
    ;@begin()
       This event signifies that the following actions should be executed
       immediately after the data set first becomes visible.
       Example:
                  ;@begin()
                  ;@  timer(15,3000)
-
-
 
    ;@end()
       This event signifies that the following actions should be executed
@@ -192,9 +144,6 @@ Events
                  ;@  sound("byebye.wav")
       This would cause the sound file "byebye.wav" to be played when the
       user stops using the data set by loading a new set or quitting KISS.        
-
-
-
 
    ;@alarm(number)
       This event takes one argument identifying it as a given alarm number.
@@ -217,18 +166,12 @@ Events
       endlessly looping cycles for things like eyes that blink every 10 seconds
       or a neon sign that flickers on the backdrop.
 
-
-
-
    ;@press(item or cel)
       This event takes one argument as an item number defining a group of
       cels or a filename defining a single cel.
       It causes any following actions to be executed when the user clicks on
       the given item or cel.
       This applies whether the item is moveable or not.
-
-
-
 
    ;@catch(item or cel)
       This event takes one argument as an item number defining a group of
@@ -237,9 +180,6 @@ Events
       the given item or cel.
       This applies only to moveable items.
 
-
-
-
    ;@fixcatch(item or cel)
       This event takes one argument as an item number defining a group of
       cels or a filename defining a single cel.
@@ -247,10 +187,6 @@ Events
       the given item or cel.
       This applies only to non-moveable items but not maximum non-moveable
       items.
-
-
-
-
 
    ;@release(item or cel)
       This event takes one argument as an item number defining a group of
@@ -262,9 +198,6 @@ Events
       back to normal when the user releases it, presumably on the doll.
       This applies whether the item is moveable or not.
 
-
-
-
    ;@drop(item or cel)
       This event takes one argument as an item number defining a group of
       cels or a filename defining a single cel.
@@ -274,10 +207,6 @@ Events
       clothing change shape as if being opened to put over the doll and then go
       back to normal when the user releases it, presumably on the doll.
       This can only be used on moveable items.
-
-
-
-
 
    ;@fixdrop(item or cel)
       This event takes one argument as an item number defining a group of
@@ -289,9 +218,6 @@ Events
       back to normal when the user releases it, presumably on the doll.
       This applies only to non-moveable items but not maximum non-moveable
       items.
-
-
-
 
    ;@unfix(item or cel)
       This event takes one argument as an item number defining a group of
@@ -308,28 +234,21 @@ Events
                  be played.
 
 
-
-
    ;@set(page number)
       This event takes one argument as a page number defined in the data set.
       It causes any following events to be executed when the user switches to
       that page.
-
-
 
    ;@col(x)
       This event takes one argument as a palette number defined in the data
       set.  It causes any following events to be executed when the user
       switches to that palette.
 
-
    ;@never()
       This event never happens and following actions are not processed.  This
       is mainly useful for hiding actions while debugging FKISS code.
 
-
-
-Future Additions?
+#Future Additions?
    Here are a few events that might added at some time in the future.
 
    ;@in(cel, cel)
@@ -339,10 +258,8 @@ Future Additions?
       the second cel.
       This event is not yet supported.
 
-
    ;@out(cel, cel)
       This event takes two arguments as a filenames defining cels.
       It causes any following actions to be executed when pixels in
       the first cel stop touching pixels in the second cel.
       This event is not yet supported.
-
