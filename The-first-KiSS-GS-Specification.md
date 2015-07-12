@@ -62,7 +62,9 @@ Description: =`memory`K
 For KISS v1.0 compatibility. KISS v2.0 or later ignores it. Its use is discouraged.
 
 Example:
+```
     =260K
+```
 
 ##Screen size
             
