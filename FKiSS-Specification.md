@@ -12,22 +12,22 @@ All lines containing FKISS statements must begin with ;@ but more than one state
 ```
                  ;@map(#1) unmap("hat.cel")
 ```
-                 ...and...
+...and...
 ```
                  ;@map(#1)
                  ;@unmap("hat.cel")
 ```
-                 ...would have the same effect
+...would have the same effect
 
    After the ;@ any amount of spaces or tabs may appear before statements:
 ```
                  ;@map(#1)
 ```
-                 ...and...
+ ...and...
 ```
                  ;@            map(#1)
 ```
-                 ...are equivalent
+...are equivalent
 
 FKISS Code is made up by an Identifier followed by a series of Events which each control series of Actions.
 
