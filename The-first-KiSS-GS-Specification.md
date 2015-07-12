@@ -57,7 +57,7 @@ The character at the top of each line is one of the following:
 
 ##Memory size
             
-Description: =<memory >K
+Description: =`memory`K
             
 For KISS v1.0 compatibility. KISS v2.0 or later ignores it. Its use is discouraged.
 
