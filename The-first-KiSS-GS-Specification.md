@@ -57,7 +57,7 @@ The character at the top of each line is one of the following:
 
 ##Memory size
             
-Description: =`memory`K
+Description: =_memory_K
             
 For KISS v1.0 compatibility. KISS v2.0 or later ignores it. Its use is discouraged.
 
@@ -68,16 +68,18 @@ Example:
 
 ##Screen size
             
-Description: (<horizontal size >, <vertical size >)
+Description: (_horizontal size_, _vertical size_)
             
 Defines the screen size. If omitted, (448,320) is assumed for KISS v2.18 compatibility. Maximum size of screen is (640,400) on KISS/GS2. (-> 7 KISS/GS Ranks)
             
 Example:
+```
      (640,400)
+```
 
 ##Palette file
 
-Description: % <Palette filename >
+Description: %_Palette filename_
             
 Describes a palette file. Palette files are numbered as 0,1,2... in the order of appearance.
             
@@ -86,57 +88,65 @@ All colors in the palette file #0 are used. But the first (transparent) color in
 All palette files must be described before description about cel files.
             
 Example:
+```
     %COL.KCF
     %COL2.KCF
+```
 
-##Border color_
+## Border color
             
-Description: [ <Border color's pixel code >
+Description: [ _Border color pixel code_
             
 Outside of the screen is filled with this pixel code.
 
 Example:
+```
     [12
+```
 
-##Cel file
+## Cell description
 
-Description: #<Mark >.<Fix > <Cel filename > [* <Palette number >] [: <Set number >...]
-            
-<Mark >: Identification number to specify object. Cels of the same Mark are unified and make an object. Object number is from 0 to 255 on KISS/GS2. (->7 KISS/GS Ranks)
-<Fix >: Fixed value. Specify this for fixed objects such as the doll's body. An object with a big value is hard to move. Value is a number from 0 to 32767. If omitted, treated as 0 (not fixed).
-<Cel filename >: Describes the filename with suffix. 
-<Palette number >: Indicates which palette file this cel uses. If omitted, treated as 0.
-<Set number >: The cel is drawn only in the sets specified here. 0 - 9 is available. If omitted, this cel is drawn in all sets. The order of cel file descriptions determines the priority in drawing cels. The number of cels is max 256. (- >7 KISS/GS Ranks)
+Description: #_Object_._Fix value_ _Cel filename_ [* _Palette number_] [: _Set number_...]
+
+Object number: Identification number to specify object. Cells of the same number are unified and make an object. Object number is from 0 to 255 on KISS/GS2. (->7 KISS/GS Ranks)
+Fix value: Specify this for fixed objects such as the doll's body. An object with a big value is hard to move. Value is a number from 0 to 32767. If omitted, treated as 0 (not fixed).
+Cell filename: Describes the filename with suffix. 
+Palette number: Indicates which palette file this cel uses. If omitted, treated as 0.
+Set number: The cel is drawn only in the sets specified here. 0 - 9 is available. If omitted, this cel is drawn in all sets. The order of cel file descriptions determines the priority in drawing cels. The number of cels is max 256. (- >7 KISS/GS Ranks)
                       
 Example:         
+```
     #2     extra.cel        :2 3 4 ; front (near)
     #4     dress-f.cel             ;
     #1.255 body.cel                ; fixed
     #4     dress-b.cel             ;
     #3     backgrnd.cel *1  :5     ; back (far)
+```
 dress-f.cel and dress-b.cel make one object, #4, that will move together.
             
 ## Set information
  
-Description: $ <Palette group > [ <xpos,ypos >...]
+Description: $_Palette group_ [ _xpos_,_ypos_...]
             
 Palette group and positions of object for each set. There are max 10 sets. This section can be overwritten by KISS save function.
             
 A long description is wrapped, and the following lines start with a ' ' (blank) character to indicate that the lines are continued from the previous line.
             
-<Palette group >: Palette group number. 0 ... 9.     
-<xpos,ypos >: Position of object (from object mark 0). Max 256 positions are described on KISS/GS2. (- >7 KISS/GS Ranks) '*' means a non-existent object.
+Palette group: Palette group number. 0 ... 9.     
+xpos,ypos: Position of object (from object mark 0). Max 256 positions are described on KISS/GS2. (- >7 KISS/GS Ranks) '*' means a non-existent object.
                       
 Example:
+```
     $2 192,11 * 56,176 55,21 259,62 15,24 375,63
     $3 43,115 154,62 372,108 253,156 * * * 165,207
         * 162,198 * 119,56 152,44 * * *
         16,355 394,362 108,355 * * * 125,261
     $0 192,11 * 56,176 55,21 259,62 15,24 375,63
+```
 
 ## Comments
             
-Description: ; <Comment >
+Description: ;_Comment_
             
 This line is ignored.
             
@@ -146,10 +156,9 @@ Future extension may determine how to include various information of the data (t
 
 Reserved for extention.
             
-# Details of cel files _
+# Details of cel file
 
 Cel files have a 32-byte header.
-       
 
 offset  size    contents
 +0      4B      Identifier 'KiSS' ( 4Bh 69h 53h 53h )
@@ -168,43 +177,35 @@ Cels of the same object are aligned at the top left corner. X,y-offsets are the 
 
 ##  Pixel data
        
-          + Pixel data order (4 bits/pixel)
+###Pixel data order (4 bits/pixel)
             
-            One raster:
-            
-
+One raster:
 ||  ||  ||
 MSB         LSB  MSB         LSB  MSB         LSB
 
 | pix0 | pix1 |  | pix2 | pix3 |  | pix4 | pix5 |  ......... | pixN |
 
-        If the width is odd, add a padding pixel of color 0. The number
-            of rasters is indicated in the height field.
-            
-          + Pixel data order (8 bits/pixel)
-            
-            One raster:
-            
+If the width is odd, add a padding pixel of color 0. The number of rasters is indicated in the height field.
 
+###Pixel data order (8 bits/pixel)
+            
+One raster:
 ||  ||  ||
 MSB         LSB  MSB         LSB  MSB         LSB
 
 |     pix0    |  |     pix1    |  |     pix2    | ...  |     pixN    |
 
-        The number of rasters is indicated in the height field.
-   
-       
-       If the top 4-byte identifier is not 'KiSS', the file format is as
-       follows:
-       
+The number of rasters is indicated in the height field.
+
+If the top 4-byte identifier is not 'KiSS', the file format is as follows:
 
 +0      W(L,H)  Width
 +2      W(L,H)  Height
 +4...   Pixel data
 
-   4 bits/pixel. X and y-offset are 0. This is the conventional format.
+4 bits/pixel. X and y-offset are 0. This is the conventional format.
        
-# Palette file detail _
+# Palette file detail
        
 Palette files have a 32-byte header.
 
@@ -219,14 +220,13 @@ offset  size    contents
 +14     W       Reserved
 +16     16B     Reserved
 
-   Caution: the reserved fields must be filled with 0.
+Caution: the reserved fields must be filled with 0.
        
 ## Palette data
        
 Palette data order (12 bits = 4096 colors)
 
 A color consists of 2 bytes. 4 bits each for red, green, blue.
-            
 
 ||  ||
 MSB         LSB  MSB         LSB
@@ -234,7 +234,6 @@ MSB         LSB  MSB         LSB
 | rrrr | bbbb |  | 0000 | gggg | ....
 
 Palette data order (24 bit = 16,777,216 colors) A color consists of 3 bytes. 8 bits each for red, green, blue.
-            
 
 ||  ||  ||
 MSB         LSB  MSB         LSB  MSB         LSB
@@ -250,7 +249,6 @@ If the top 4-byte identifier is not 'KiSS', the file format is as follows:
 12 bits/color, 16 colors in a palette group, 10 groups. This is the conventional format.
        
 # KISS/GS Ranks
-       
 
 Rank            size      colors max cels
 --------------- ---------- ---- ----------
@@ -262,9 +260,9 @@ Rank            size      colors max cels
 
 These are just standards. When you implement a KISS program on your system, you should support the maximum ability of the hardware. When you create KISS data you are encouraged to consider these ranks. The lower rank the data conforms to, the more users can  play with it. However, you don't have to conform it to unnecessarily low ranks.
        
-# Appendix _
+# Appendix
        
-This originally said: 
+The appendix originally said:
 This document is in public domain. Send bug reports, questions, comments and problems to UHD98984@pcvan.or.jp (yav). Thank you.
 
 ITO Takayuki <yuki@is.s.u-tokyo.ac.jp >
