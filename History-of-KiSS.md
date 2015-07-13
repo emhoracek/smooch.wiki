@@ -37,4 +37,6 @@ The most important is that tools and viewers became out of date. In the early 20
 
 ![UltraKiSS](http://i.imgur.com/zwWQkh7t.png)
 
+The KiSS community was also far too dependent on a single site, OtakuWorld, and a single developer, Dov. Dov did incredible work, but KiSS artists should've taken more onto themselves in terms of hosting dolls and creating tools. When Dov had a personal crisis for a year or so and couldn't update the Big KiSS Page, it was pretty much the death knell for the community.
+
 Another issue was the blend of kid-friendly, teen-friendly, adult, and pornographic dolls that were available. It was hard to tell if a doll was going to be a cute mix-and-match fashion doll or something very very creepy. At the time, I just winced and deleted the file if I guessed wrong, but as an adult, the prospect of accidentally downloading child pornography is a lot more alarming. I imagine many younger users were prevented from enjoying KiSS because of stuff like this.
