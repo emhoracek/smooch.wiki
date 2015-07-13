@@ -12,12 +12,24 @@ Over the decade KiSS was actively used, different groups of people used KiSS in 
 
 Most dolls were based on anime/manga characters. Lots of pornographic dolls. I get the impression that most of the folks making these dolls were 4chan-before-4chan.
 
+![](http://i.imgur.com/y0nAOTc.png)
+
+An early Sailor Moon doll by MIO.
+
 ## Non-Japanese anime fans: 1994 - 2007
 Most dolls are still based on anime, but now non-Japanese artists. Not as many Japanese artists are submitting to Otakuworld. The non-Japanese anime fans are also making original character and comic book-inspired dolls. Still lots of porn.
 
-## Early non-anime dollmakers: 1997 - 1999
+![](http://i.imgur.com/SnADwP0.png)
 
-The era of Emby Quinn, Batchix, Jade Gordon, tea, etc, who were very influential in making dolls that broke from the anime aesthetic. They helped spread KiSS beyond anime fans, especially to the goth subculture. Their dolls often had dark and/or sexual themes.
+Male and Female Ranma by Dov Sherman
+
+## Early non-anime dollmakers 
+
+I feel like there was an "era" here, when KiSS wasn't all about anime and it wasn't all about cute fashion either. Maybe call it the "era of Emby Quinn". :)
+
+![](http://i.imgur.com/IqALU3u.png)
+
+Emby Quinn self portrait
 
 ## Fashion dolls: 2000 - 2007
 
