@@ -5,3 +5,5 @@ A typical KiSS doll: [Spark by Kimiki](http://otakuworld.com/kiss/dolls/pages/k/
 ![Playing with a KiSS doll](http://i.imgur.com/UnxpRmL.gif)
 
 For more information, Fox Lee gives excellent [summary](http://foxlee.deviantart.com/journal/Mysterious-KiSS-Understanding-Kisekae-214182466) on their deviantART page.
+
+Two other resources are [The Big KiSS Page](http://otakuworld.com/kiss/) and [Eph's Kiss Cafe](http://kisscafe.ephralon.de/).
