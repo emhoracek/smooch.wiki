@@ -4,14 +4,14 @@ Over the decade or so when KiSS was actively used, different groups of people us
 
 ## Japanese BBS users: 1991 - 1995
 
-Most dolls were based on anime/manga characters. Lots of pornographic dolls. I get the impression that most of the folks making these dolls were 4chan-before-4chan.
+Most dolls were based on anime/manga characters. Dolls had small wardrobes and no animations/effects (FKiSS didn't exist yet). 
 
 ![](http://i.imgur.com/y0nAOTc.png)
 
 An early Sailor Moon doll by MIO.
 
 ## Non-Japanese anime fans: 1994 - 2007
-Most dolls are still based on anime, but now non-Japanese artists are making them. Not as many Japanese artists are submitting to Otakuworld. The non-Japanese anime fans are also making original character and comic book-inspired dolls. Still lots of porn.
+Most dolls are still based on anime, but now non-Japanese artists are making them.  They're also making original character and comic book-inspired dolls. 
 
 ![](http://i.imgur.com/SnADwP0.png)
 
@@ -37,6 +37,6 @@ The most important factory (IMHO) is that tools and viewers and the tutorials de
 
 ![UltraKiSS](http://i.imgur.com/zwWQkh7t.png)
 
-The KiSS community was also far too dependent on a single site, OtakuWorld, and a single developer, Dov. Dov did incredible work, but KiSS artists should've taken more onto themselves in terms of hosting dolls and creating tools. When Dov had a personal crisis for a year or so and couldn't update the Big KiSS Page, it was pretty much the death knell for the community.
+The KiSS community was also far too dependent on a single site, OtakuWorld, and a single developer, Dov. Dov did incredible work, but KiSS artists should've taken more onto themselves in terms of hosting dolls and creating tools. When Dov was unable to update the Big KiSS Page (for over a year?) at one point, it was pretty much the death knell for the community.
 
 Another issue was the blend of kid-friendly, teen-friendly, adult, and pornographic dolls that were available. It was hard to tell if a doll was going to be a cute mix-and-match fashion doll or something very very creepy. At the time, I just winced and deleted the file if I guessed wrong, but as an adult, the prospect of accidentally downloading child pornography is a lot more alarming. I imagine many younger users were prevented from enjoying KiSS because of stuff like this.
