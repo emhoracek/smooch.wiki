@@ -1,6 +1,6 @@
 # Trends within KiSS
 
-Over the decade KiSS was actively used, different groups of people used KiSS in different ways. I'm basing the dates below on OtakuWorld's "time" listing and vague memory, since I wasn't around for most of it. Would appreciate clarification from long-time participants in the community.
+Over the decade or so when KiSS was actively used, different groups of people used KiSS in different ways. I'm basing the dates below on OtakuWorld's "time" listing and vague memory, since I wasn't around for most of it. Would appreciate clarification from long-time participants in the community.
 
 ## Japanese BBS users: 1991 - 1995
 
