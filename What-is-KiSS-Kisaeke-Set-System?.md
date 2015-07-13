@@ -25,7 +25,6 @@ By 2008, the KiSS dolls forums were dead, the few artists left had moved to devi
 
 The most important is that tools and viewers became out of date. In the early 2000's, artists who upgraded their operating system started finding that their KiSS-making tools were broken. The work-arounds and alternatives were so frustrating they'd often quit making dolls altogether. Today very few tools work with Windows 8, except for UltraKiSS. And while UltraKiSS works, the creator for some reason found the need to cover the app in obnoxious panty-shot anime art, so some artists (including myself) refuse to use it.
 
-![UltraKiSS](http://i.imgur.com/zwWQkh7.png)
-What about this says "dress-up doll"?
+![UltraKiSS](http://i.imgur.com/zwWQkh7t.png)
 
 Another issue was the blend of kid-friendly, teen-friendly, adult, and pornographic dolls that were available. It was hard to tell if a doll was going to be a cute mix-and-match fashion doll or something very very creepy. At the time, I just winced and deleted the file if I guessed wrong, but as an adult, the prospect of accidentally downloading child pornography is a lot more alarming. I imagine many younger users were prevented from enjoying KiSS because of stuff like this.
