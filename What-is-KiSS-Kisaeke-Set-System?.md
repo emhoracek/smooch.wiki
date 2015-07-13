@@ -18,7 +18,7 @@ The era of Emby Quinn, Batchix, Jade Gordon, tea, etc, who were very influential
 
 ## Fashion dolls: 2000 - present
 
-This is the era I'm most familiar with. Kimiki, Silent Angel, Punky, and RyogasGirl all started making dolls in 1991-2000. All four were teenage girls and anime fans and together they started the trend of cute fashion dolls that took over the community at its peak popularity. Their dolls were mostly very kid-friendly and attracted a lot of younger people to KiSS.
+This is the era I'm most familiar with. Kimiki, Silent Angel, Punky, and RyogasGirl all started making dolls in 1999-2000. All four were teenage girls and anime fans and together they started the trend of cute fashion dolls that took over the community at its peak popularity. Their dolls were mostly very kid-friendly and attracted a lot of younger people to KiSS.
 
 # The End of KiSS
 
