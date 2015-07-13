@@ -6,7 +6,7 @@ Over the decade KiSS was actively used, different groups of people used KiSS in 
 
 ## Japanese BBS users: 1991 - 1995
 
-Most dolls were based on anime/manga characters or were original "pretty girls" dolls. Lots of pornographic dolls. I get the impression that most of the folks making these dolls were 4chan-before-4chan.
+Most dolls were based on anime/manga characters. Lots of pornographic dolls. I get the impression that most of the folks making these dolls were 4chan-before-4chan.
 
 ## Non-Japanese anime fans: 1994 - 2007
 Most dolls are still based on anime, but now non-Japanese artists. Not as many Japanese artists are submitting to Otakuworld. The non-Japanese anime fans are also making original character and comic book-inspired dolls. Still lots of porn.
