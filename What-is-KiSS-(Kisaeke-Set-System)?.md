@@ -2,8 +2,7 @@ The Kisaeke Set System is a format for creating dress-up dolls. According to [Wi
 
 A typical KiSS doll: [Spark by Kimiki](http://otakuworld.com/kiss/dolls/pages/k/ki_spark.htm)
 
-![Playing with a KiSS doll](http://i.imgur.com/UnxpRmL.gifv)
-
+![Playing with a KiSS doll](http://i.imgur.com/UnxpRmL.gif)
 
 # KiSS subcultures
 
