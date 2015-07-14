@@ -2,6 +2,8 @@
 
 Over the decade or so when KiSS was actively used, different groups of people used KiSS in different ways. I'm basing the dates below on OtakuWorld's "time" listing and vague memory, since I wasn't around for most of it. Would appreciate clarification from long-time participants in the community.
 
+I just feel sure that there were broadly two eras of KiSS: an earlier, male-dominated era (corresponding to the male-dominated internet in general) and a later, female-dominated era (when teenage girls started using the internet/the era of dollz).  Here's an [essay](http://www.ericzimmerman.com/texts/KISS.html) about early (pre-FKiSS) culture: it doesn't speak to my experiences as a KiSS doll player or artist AT ALL. For us, our dolls were all about dressing UP, not the hypersexualized stripping of earlier dolls. There's no clear-cut time when this shift happened, but there definitely was a shift.
+
 ## Japanese BBS users: 1991 - 1995
 
 Most dolls were based on anime/manga characters. Dolls had small wardrobes and no animations/effects (FKiSS didn't exist yet). 
@@ -39,4 +41,4 @@ The most important factory (IMHO) is that tools and viewers and the tutorials de
 
 The KiSS community was also far too dependent on a single site, OtakuWorld, and a single developer, Dov. Dov did incredible work, but KiSS artists should've taken more onto themselves in terms of hosting dolls and creating tools. When Dov was unable to update the Big KiSS Page (for over a year?) at one point, it was pretty much the death knell for the community.
 
-Another issue was the blend of kid-friendly, teen-friendly, adult, and pornographic dolls that were available. It was hard to tell if a doll was going to be a cute mix-and-match fashion doll or something very very creepy. At the time, I just winced and deleted the file if I guessed wrong, but as an adult, the prospect of accidentally downloading child pornography is a lot more alarming. I imagine many younger users were prevented from enjoying KiSS because of stuff like this.
+Another issue was the blend of kid-friendly, teen-friendly, adult, and pornographic dolls that were available. It was hard to tell if a doll was going to be a cute mix-and-match fashion doll or something very very creepy. At the time, I just winced and deleted the file if I guessed wrong, but as an adult, the prospect of accidentally downloading child pornography is a lot more alarming. I imagine many users were unable to enjoy KiSS because of stuff like this.
