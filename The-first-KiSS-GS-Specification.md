@@ -160,16 +160,17 @@ Reserved for extention.
 
 Cel files have a 32-byte header.
 
-offset  size    contents
-+0      4B      Identifier 'KiSS' ( 4Bh 69h 53h 53h )
-+4      B       Cel file mark ( 20h )
-+5      B       bits per pixel ( 4 or 8 )
-+6      W       Reserved
-+8      W(L,H)  Width ( 1 ... XMAX )
-+10     W(L,H)  Height ( 1 ... YMAX )
-+12     W(L,H)  x-offset ( 0 ... XMAX-1 )
-+14     W(L,H)  y-offset ( 0 ... YMAX-1 )
-+16     16B     Reserved
+offset |  size  | contents
+-------|--------| -------------------------------------
++0     | 4B     | Identifier 'KiSS' ( 4Bh 69h 53h 53h )
++4     | B      | Cel file mark ( 20h )
++5     | B      | bits per pixel ( 4 or 8 )
++6     | W      | Reserved
++8     | W(L,H) | Width ( 1 ... XMAX )
++10    | W(L,H) | Height ( 1 ... YMAX )
++12    | W(L,H) | x-offset ( 0 ... XMAX-1 )
++14    | W(L,H) | y-offset ( 0 ... YMAX-1 )
++16    | 16B    | Reserved
 
 Caution: the reserved field must be filled with 0.
        
