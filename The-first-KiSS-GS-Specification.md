@@ -251,13 +251,12 @@ If the top 4-byte identifier is not 'KiSS', the file format is as follows:
        
 # KISS/GS Ranks
 
-Rank            size      colors max cels
---------------- ---------- ---- ----------
-  KISS/GS1      640 x 400   16     128          ; KISS v2.24c
-  KISS/GS2      640 x 400   256    256          ; KISS v2.37
-  KISS/GS3      768 x 480   256    256          ; draft
-  KISS/GS4      768 x 480   256    512          ; draft
---------------- ---------- ---- ----------
+Ran       | size      | colors | max cels | (comments)
+----------|-----------|--------|----------|----------------
+ KISS/GS1 | 640 x 400 | 16     | 128      | KISS v2.24c
+ KISS/GS2 | 640 x 400 | 256    | 256      | KISS v2.37
+ KISS/GS3 | 768 x 480 | 256    | 256      | draft
+ KISS/GS4 | 768 x 480 | 256    | 512      | draft
 
 These are just standards. When you implement a KISS program on your system, you should support the maximum ability of the hardware. When you create KISS data you are encouraged to consider these ranks. The lower rank the data conforms to, the more users can  play with it. However, you don't have to conform it to unnecessarily low ranks.
        
