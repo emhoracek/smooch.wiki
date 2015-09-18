@@ -251,7 +251,7 @@ If the top 4-byte identifier is not 'KiSS', the file format is as follows:
        
 # KISS/GS Ranks
 
-Ran       | size      | colors | max cels | (comments)
+Rank      | size      | colors | max cels | (comments)
 ----------|-----------|--------|----------|----------------
  KISS/GS1 | 640 x 400 | 16     | 128      | KISS v2.24c
  KISS/GS2 | 640 x 400 | 256    | 256      | KISS v2.37
