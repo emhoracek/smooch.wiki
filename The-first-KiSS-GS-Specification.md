@@ -210,16 +210,17 @@ If the top 4-byte identifier is not 'KiSS', the file format is as follows:
        
 Palette files have a 32-byte header.
 
-offset  size    contents
-+0      4B      Identifier 'KiSS' ( 4Bh 69h 53h 53h )
-+4      B       Palette file mark ( 10h )
-+5      B       bits per color ( 12 or 24 )
-+6      W       Reserved
-+8      W(L,H)  number of colors in one palette group ( 1 ... 256 )
-+10     W(L,H)  number of palette groups ( 1 ... 10 )
-+12     W       Reserved
-+14     W       Reserved
-+16     16B     Reserved
+offset | size   | contents
+-------|--------|----------
++0     | 4B     | Identifier 'KiSS' ( 4Bh 69h 53h 53h )
++4     | B      | Palette file mark ( 10h )
++5     | B      | bits per color ( 12 or 24 )
++6     | W      | Reserved
++8     | W(L,H) | number of colors in one palette group ( 1 ... 256 )
++10    | W(L,H) | number of palette groups ( 1 ... 10 )
++12    | W      | Reserved
++14    | W      | Reserved
++16    | 16B    | Reserved
 
 Caution: the reserved fields must be filled with 0.
        
