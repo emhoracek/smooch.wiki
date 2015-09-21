@@ -1,4 +1,4 @@
-This is an edited (for formatting and clarity) version of [the original KiSS/GS specification](http://otakuworld.com/kiss/download/kissfrmt.txt) by K.O.S. The references to "new" and "old" are relative to 1991. :) The "old" version referenced here had no specification at all apparently.
+This is an edited (for formatting and clarity) version of [the original KiSS specification](http://otakuworld.com/kiss/download/kissfrmt.txt) by K.O.S. The references to "new" and "old" are relative to 1991. :) The "old" version referenced here had no specification at all apparently.
        
 # Introduction
        
