@@ -10,22 +10,22 @@ FKISS extension format is an extension to the existing KISS configuration format
 All lines containing FKISS statements must begin with ;@ but more than one statement can appear on a line.  For example:
 
 ```
-                 ;@map(#1) unmap("hat.cel")
+;@map(#1) unmap("hat.cel")
 ```
 ...and...
 ```
-                 ;@map(#1)
-                 ;@unmap("hat.cel")
+;@map(#1)
+;@unmap("hat.cel")
 ```
 ...would have the same effect
 
    After the ;@ any amount of spaces or tabs may appear before statements:
 ```
-                 ;@map(#1)
+;@map(#1)
 ```
  ...and...
 ```
-                 ;@            map(#1)
+;@            map(#1)
 ```
 ...are equivalent
 
@@ -74,7 +74,7 @@ An Action is a command which is immediately executed. The sequence of actions in
       position.
       Example:
          ;@move(#5, 10, -3) ; Causes item #5 to move 10 pixels to the
-                              right and 3 pixels up
+             right and 3 pixels up
 
    ;@changeset(number)
       This event takes one argument as a set/page number.
@@ -125,23 +125,29 @@ An Action is a command which is immediately executed. The sequence of actions in
       which begin from start up.
       Initialization takes place before the data set becomes visible.
       Example:
-                 ;@initialize()
-                 ;@  unmap(#5)
-                 ;@  sound("welcome.wav")
+
+```
+;@initialize()
+;@  unmap(#5)
+;@  sound("welcome.wav")
+```
 
    ;@begin()
       This event signifies that the following actions should be executed
       immediately after the data set first becomes visible.
       Example:
-                 ;@begin()
-                 ;@  timer(15,3000)
+
+```
+;@begin()
+;@  timer(15,3000)
+```
 
    ;@end()
       This event signifies that the following actions should be executed
       immediately when the data set is being unloaded at the end of use.
       Example:
-                 ;@end()
-                 ;@  sound("byebye.wav")
+;@end()
+;@  sound("byebye.wav")
       This would cause the sound file "byebye.wav" to be played when the
       user stops using the data set by loading a new set or quitting KISS.        
 
@@ -153,10 +159,14 @@ An Action is a command which is immediately executed. The sequence of actions in
       This event should be followed by a series of actions to be executed
       when the alarm is called.  Alarms can only be called by timer() commands.
       Example:
-                 ;@alarm(15) map(#5) unmap(#6) timer(16, 6000)
-                 ;@alarm(16)
-                 ;@  map(#6) unmap(#5)
-                 ;@  timer(15, 6000)
+
+```
+;@alarm(15) map(#5) unmap(#6) timer(16, 6000)
+;@alarm(16)
+;@  map(#6) unmap(#5)
+;@  timer(15, 6000)
+```
+
       In our begin() example, alarm 15 was called at start up to begin
       after three seconds.  Here we define alarm 15 as making item 5 visible
       again, making item 6 invisible, and starting a timer for alarm 16 after 6
@@ -226,13 +236,15 @@ An Action is a command which is immediately executed. The sequence of actions in
       on the item or cel enough times that the item's fixedness has counted
       down.  This can only be used once from start up.
       Example:
-                 #12.20 hat.cel  ; Defining an object with fixedness of 20
-                 [...intervening stuff omitted...]
-                 ;@unfix(#12) sound("hatsoff.wav")
-                 In this example, when the user has clicked on the hat 20 times
-                 so that it now becomes moveable, the sound "hatsoff.wav" will
-                 be played.
 
+```
+#12.20 hat.cel  ; Defining an object with fixedness of 20
+[...intervening stuff omitted...]
+;@unfix(#12) sound("hatsoff.wav")
+In this example, when the user has clicked on the hat 20 times
+so that it now becomes moveable, the sound "hatsoff.wav" will
+be played.
+```
 
    ;@set(page number)
       This event takes one argument as a page number defined in the data set.
