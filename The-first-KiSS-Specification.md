@@ -27,14 +27,14 @@ KISS/GSn ( n = 1,2,3,... )_(-> 7 KISS/GS Ranks)
 
 KISS is a image viewer program with transparency processing. It is able to display overlapped pictures and  allow the user to manipulate them with real-time mouse  operation.
                 
-##Files
+## Files
 
 KISS needs the following files.
 * Cel file -- Image data to be moved. An array of pixels. Pixel code 0 the is transparent pixel.
 * Palette file -- Defines actual colors of pixels.
 * Configuration file -- Describes the overlapping order and positions of cels, etc. KISS reads this first and refers it to read other files. This file is a text file created with a text editor. Some parts of it may be changed by KISS program's save function.
                  
-##Technical terms              
+## Technical terms              
 
 * Cel -- The basic image element.
 * Object -- A unit of pictures to move or display; composed of one or more cels.
@@ -55,7 +55,7 @@ Palette/cel filenames are composed of the basename (max 8 bytes) + the suffix (m
        
 The character at the top of each line is one of the following:
 
-##Memory size
+## Memory size
             
 Description: =_memory_K
             
@@ -66,7 +66,7 @@ Example:
     =260K
 ```
 
-##Screen size
+## Screen size
             
 Description: (_horizontal size_, _vertical size_)
             
@@ -77,7 +77,7 @@ Example:
      (640,400)
 ```
 
-##Palette file
+## Palette file
 
 Description: %_Palette filename_
             
@@ -178,7 +178,7 @@ Cels of the same object are aligned at the top left corner. X,y-offsets are the 
 
 ##  Pixel data
        
-###Pixel data order (4 bits/pixel)
+### Pixel data order (4 bits/pixel)
             
 One raster:
 ||  ||  ||
@@ -188,7 +188,7 @@ MSB         LSB  MSB         LSB  MSB         LSB
 
 If the width is odd, add a padding pixel of color 0. The number of rasters is indicated in the height field.
 
-###Pixel data order (8 bits/pixel)
+### Pixel data order (8 bits/pixel)
             
 One raster:
 ||  ||  ||
