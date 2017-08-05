@@ -31,14 +31,14 @@ All lines containing FKISS statements must begin with ;@ but more than one state
 
 FKISS Code is made up by an Identifier followed by a series of Events which each control series of Actions.
 
-##Identifier
+## Identifier
 
 `;@EventHandler`
 This is the first line of the FKISS animation/sound code.  It alerts
 FKISS that following lines should be read as FKISS commands.  Only lines
 appearing after this statement are treated as FKISS code.
 
-##Actions
+## Actions
 An Action is a command which is immediately executed. The sequence of actions in a given event is not defined.  In an ideal implementation, all actions defined for a given event would have parallel execution (occur at the exact same time).  Usual implementation executes action in listed order
 
 `;@map(item or cel)`
@@ -267,7 +267,7 @@ switches to that palette.
 This event never happens and following actions are not processed.  This
 is mainly useful for hiding actions while debugging FKISS code.
 
-#Future Additions?
+# Future Additions?
 Here are a few events that might added at some time in the future.
 
 `;@in(cel, cel)`
