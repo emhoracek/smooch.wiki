@@ -1,4 +1,4 @@
-#Dress-up is important
+# Dress-up is important
 
 Whether it's KiSS, Adobe Flash dollmakers, Barbie, or Bratz, dress-up dolls are important.
 
@@ -10,17 +10,17 @@ But dress-up fantasies aren't just for little kids.
 
 Fashion is a BIG DEAL. Consider:
 
-* poor people who can't afford to experiment or take risks buying clothes
-* people with bodies that are too big or too small for mainstream fashion
-* goths/punks/hipsters who are shy and are scared to draw attention to themselves by wearing interesting clothes
-* people who others perceive as being the "wrong" gender for whatever clothes they'd like to wear
-* people who live in communities where they might face physical danger for wearing what they'd like to wear
+ * poor people who can't afford to experiment or take risks buying clothes
+ * people with bodies that are too big or too small for mainstream fashion
+ * goths/punks/hipsters who are shy and are scared to draw attention to themselves by wearing the clothes they would like
+ * people who others perceive as being the "wrong" gender for whatever clothes they'd like to wear
+ * people who live in communities where they might face physical danger for wearing what they'd like to wear
 
 Playing dress-up can provide an outlet for a lot of frustrations.
 
 Further, because of all these tensions, it's a great artistic opportunity.
 
-#What makes KiSS special?
+# What makes KiSS special?
 
 Several things distinguish KiSS from dress-up games and dollmakers. The most important is that KiSS is a format, not a single doll. Many young girls have played with apps like "Barbie Fashionistas" -- but could those girls then draw their own outfits for Barbie for scratch, add them to the doll, and share them with their friends? Could they take Barbies others had uploaded and build their own dolls around different characters? Very few dress-up apps have this flexibility. But KiSS does.
 
