@@ -22,7 +22,7 @@ Further, because of all these tensions, it's a great artistic opportunity.
 
 # What makes KiSS special?
 
-Several things distinguish KiSS from dress-up games and dollmakers. The most important is that KiSS is a format, not a single doll. Many young girls have played with apps like "Barbie Fashionistas" -- but could those girls then draw their own outfits for Barbie for scratch, add them to the doll, and share them with their friends? Could they take Barbies others had uploaded and build their own dolls around different characters? Very few dress-up apps have this flexibility. But KiSS does.
+Several things distinguish KiSS from dress-up games and dollmakers. The most important is that KiSS is a format, not a single doll. Many young girls have played with apps like "Barbie Fashionistas" -- but could those girls then draw their own outfits for Barbie from scratch, add them to the doll, and share them with their friends? Could they take Barbies others had uploaded and build their own dolls around different characters? Very few dress-up apps have this flexibility. But KiSS does.
 
 The "Set" in Kisaeke Set System comes from the ability for dolls to have multiple "sets" of clothing. Artists often used this to tells stories about the characters they were dressing up. Set 1 could be Spring, set 2 Summer, set 3 Fall... The sets could follow a rock star's rise from poverty or fame, or tragic goth kid's descent into madness.
 
