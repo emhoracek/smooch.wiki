@@ -35,7 +35,7 @@ This is the era I'm most familiar with. Kimiki, Silent Angel, Punky, and RyogasG
 
 By 2008, the KiSS dolls forums were dead, the few artists left had moved to deviantART, and only a few dolls were being uploaded to the Big KiSS Page each month. The Big KiSS Page was last updated in 2012. So what killed KiSS? 
 
-The most important factor (IMHO) is that tools and viewers and the tutorials dependent on them became out of date. In the mid 2000's, artists who upgraded their operating systems started finding that their KiSS-making tools were broken. The work-arounds and alternatives were so frustrating they'd often quit making dolls altogether. Aspiring new artists had to figure out which tutorials were accurate and which were outdated, so usually they quit and went to other technologies like IMVU or Flash. Today very few tools work with Windows 8, except for UltraKiSS. And while UltraKiSS works, the creator for some reason found the need to cover the app in obnoxious fanservice-y anime art, so some artists (including myself) refuse to use it.
+The most important factor (IMHO) is that tools and viewers and the tutorials dependent on them became out of date. In the mid 2000's, artists who upgraded their operating systems started finding that their KiSS-making tools were broken. The work-arounds and alternatives were so frustrating they'd often quit making dolls altogether. Aspiring new artists had to figure out which tutorials were accurate and which were outdated, so usually they quit and went to other technologies like IMVU or Flash. Today UltraKiSS is the only one remaining, and I'm not sure the last time it was updated.
 
 ![UltraKiSS](http://i.imgur.com/zwWQkh7t.png)
 
