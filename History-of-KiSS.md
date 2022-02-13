@@ -37,6 +37,4 @@ By 2008, the KiSS dolls forums were dead, the few artists left had moved to devi
 
 The most important factor (IMHO) is that tools and viewers and the tutorials dependent on them became out of date. In the mid 2000's, artists who upgraded their operating systems started finding that their KiSS-making tools were broken. The work-arounds and alternatives were so frustrating they'd often quit making dolls altogether. Aspiring new artists had to figure out which tutorials were accurate and which were outdated, so usually they quit and went to other technologies like IMVU or Flash. Today UltraKiSS is the only one remaining, and I'm not sure the last time it was updated.
 
-![UltraKiSS](http://i.imgur.com/zwWQkh7t.png)
-
 The KiSS community was also far too dependent on a single site, OtakuWorld, and a single developer, Dov. Dov did incredible work, but KiSS artists should've taken more onto themselves in terms of hosting dolls and creating tools. When Dov was unable to update the Big KiSS Page (for over a year?) at one point, it was pretty much the death knell for the community.
