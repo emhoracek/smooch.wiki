@@ -109,10 +109,16 @@ Example:
 Description: #_Object_._Fix value_ _Cel filename_ [* _Palette number_] [: _Set number_...]
 
 Object number: Identification number to specify object. Cells of the same number are unified and make an object. Object number is from 0 to 255 on KISS/GS2. (->7 KISS/GS Ranks)
+
 Fix value: Specify this for fixed objects such as the doll's body. An object with a big value is hard to move. Value is a number from 0 to 32767. If omitted, treated as 0 (not fixed).
+
 Cell filename: Describes the filename with suffix. 
+
 Palette number: Indicates which palette file this cel uses. If omitted, treated as 0.
-Set number: The cel is drawn only in the sets specified here. 0 - 9 is available. If omitted, this cel is drawn in all sets. The order of cel file descriptions determines the priority in drawing cels. The number of cels is max 256. (- >7 KISS/GS Ranks)
+
+Set number: The cel is drawn only in the sets specified here. 0 - 9 is available. If omitted, this cel is drawn in all sets. 
+
+The order of cel file descriptions determines the priority in drawing cels. The number of cels is max 256. (- >7 KISS/GS Ranks)
                       
 Example:         
 ```
